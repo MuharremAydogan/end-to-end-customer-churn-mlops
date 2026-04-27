@@ -1,0 +1,17 @@
+data_ingestion:
+  data_path: "radheshyamkollipara/bank-customer-churn"
+
+data_transformation:
+  train_output_path: "artifacts/transformed_data/train.csv"
+  test_output_path: "artifacts/transformed_data/test.csv"
+  le_pickle_path: "artifacts/transformed_data/le.pkl"
+  scaler_pickle_path: "artifacts/transformed_data/scaler.pkl"
+
+data_validation:
+  report_path: "artifacts/data_validation/report.json"
+
+model_trainer:
+  model_output_path: "artifacts/model_trainer/model.pkl"
+
+model_evaluation:
+  report_output_path: "artifacts/model_evaluation/report.json"
